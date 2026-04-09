@@ -257,6 +257,17 @@
             "spec": "gtfs-rt",
             "url": "https://amarillo.mobidata-bw.de/region/bw/gtfs-rt",
             "use-feed-proxy": true
+        },
+        {
+            "name": "LimeHamburg",
+            "type": "transitland-atlas",
+            "transitland-atlas-id": "f-lime~Hamburg~gbfs"
+        },
+        {
+            "name": "DottHamburg",
+            "type": "url",
+            "url": "https://gbfs.api.ridedott.com/public/v2/hamburg/gbfs.json",
+            "spec": "gbfs"
         }
     ]
 }
